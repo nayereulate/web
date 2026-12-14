@@ -1,6 +1,7 @@
 // =========================================================================
 // NAYER | EULATE — Datos en vivo desde la API pública de GitHub
 //   GH.get(path)      fetch con caché local de 1 h (la API permite 60 req/h)
+//   GH.get(path, { fresh: true })  siempre consulta la API; la caché solo si falla
 //   GH.ago(iso)       "hace 3 semanas"
 //   [data-repo]       en tarjetas: añade versión, lenguaje y última actualización
 //   #ghStatus         en index: último repo con actividad
@@ -20,10 +21,11 @@
     try { localStorage.setItem(key, JSON.stringify({ t: Date.now(), d: data })); } catch (e) { /* sin almacenamiento */ }
   }
 
-  function get(path) {
+  function get(path, opts) {
     const key = 'gh:' + path;
     const cached = readCache(key);
-    if (cached && Date.now() - cached.t < TTL) return Promise.resolve(cached.d);
+    const fresh = opts && opts.fresh;
+    if (!fresh && cached && Date.now() - cached.t < TTL) return Promise.resolve(cached.d);
     if (inflight[path]) return inflight[path];
     inflight[path] = fetch(API + path, { headers: { Accept: 'application/vnd.github+json' } })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -51,7 +53,7 @@
   document.querySelectorAll('[data-repo]').forEach((card) => {
     if (card.classList.contains('release-card')) return; // releases.js se encarga
     const repo = card.getAttribute('data-repo');
-    Promise.all([get('/repos/' + USER + '/' + repo), get('/repos/' + USER + '/' + repo + '/releases/latest')]).then(([info, rel]) => {
+    Promise.all([get('/repos/' + USER + '/' + repo), get('/repos/' + USER + '/' + repo + '/releases/latest', { fresh: true })]).then(([info, rel]) => {
       if (!info) return;
       const bits = [];
       if (rel && rel.tag_name) bits.push('<span class="repo-meta__tag">' + window.icon('tag') + rel.tag_name.replace(/[<>&]/g, '') + '</span>');

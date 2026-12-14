@@ -117,7 +117,7 @@ window.RELEASES = [
     grid.insertBefore(card, addCard);
 
     if (!r.repo || !window.GH) return;
-    window.GH.get('/repos/' + window.GH.user + '/' + r.repo + '/releases/latest').then((rel) => {
+    window.GH.get('/repos/' + window.GH.user + '/' + r.repo + '/releases/latest', { fresh: true }).then((rel) => {
       if (!rel || !rel.tag_name) return;
       const assets = (rel.assets || []).map((a) => ({
         platform: platformOf(a.name),
