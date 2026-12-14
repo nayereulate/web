@@ -16,9 +16,9 @@ window.RELEASES = [
     app: 'DigitalBook',
     repo: 'DigitalBook',
     icon: 'book',
-    version: 'v1.0.0',
-    date: '2026-08-27',
-    notes: 'App de notas para tablets con animación de página real, panel de lápiz/borrador y varios cuadernos.',
+    version: 'v1.1.0',
+    date: '2026-12-14',
+    notes: 'App de notas para tablets. Nuevo: lazo, láser, formas, fotos, carpetas, exportar, copia de seguridad y modo oscuro.',
     downloads: [
       { platform: 'android', url: 'https://github.com/nayereulate/DigitalBook/releases/latest/download/DigitalBook.apk' }
     ]
