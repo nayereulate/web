@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js" data-root="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps — Las apps de Nayer Dev</title>
+<meta name="description" content="Todas las apps de Nayer Dev en un solo lugar: DigitalBook y las que vienen. Entra a cada una para ver qué hace y cómo conseguirla.">
+<meta name="theme-color" content="#09011a">
+<link rel="canonical" href="https://nayer.dev/apps/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nayer | Eulate">
+<meta property="og:title" content="Apps de Nayer Dev">
+<meta property="og:description" content="Todas mis apps en un solo lugar.">
+<meta property="og:url" content="https://nayer.dev/apps/">
+<meta property="og:image" content="https://nayer.dev/digitalbook/icono.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../digitalbook/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/ui.css">
+<link rel="stylesheet" href="../css/about.css">
+<link rel="stylesheet" href="apps.css">
+</head>
+<body>
+<script src="../js/icons.js"></script>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<div id="bg"></div>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="grid-floor" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="../index.html">NAYER<span>|</span>EULATE</a>
+  <button class="cmdk-btn" type="button" data-cmdk aria-label="Abrir buscador del sitio"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="cmdk-btn__label">Buscar</span><kbd data-mod-key>Ctrl</kbd><kbd>K</kbd></button>
+  <a class="back-btn" href="../index.html" title="Volver al inicio">◀ INICIO</a>
+</header>
+
+<main id="main">
+
+  <section class="section apps-head">
+    <p class="apps-kicker">PLAYER 1 · USUARIOS</p>
+    <h1 class="section-title"><span class="tag">APPS</span> MIS APPS</h1>
+    <p class="section-lead">Todo lo que construyo para que lo uses. Toca una app para ver qué hace y cómo conseguirla.</p>
+
+    <div class="apps-filter" role="group" aria-label="Filtrar por categoría">
+      <button type="button" class="apps-chip is-on" data-filter="todas" aria-pressed="true">Todas</button>
+      <button type="button" class="apps-chip" data-filter="estudio" aria-pressed="false">Estudio</button>
+      <button type="button" class="apps-chip" data-filter="herramientas" aria-pressed="false">Herramientas</button>
+    </div>
+  </section>
+
+  <section class="section apps-section" aria-label="Apps">
+    <ul class="apps-grid">
+      <!-- Para agregar una app: copia este <li>, cambia el ícono, el nombre, el texto y el enlace a su landing. -->
+      <li class="app reveal" data-cat="estudio">
+        <a class="app__link" href="../digitalbook/">
+          <img class="app__icon" src="../digitalbook/icono.png" alt="" width="96" height="96">
+          <span class="app__body">
+            <span class="app__name">DigitalBook</span>
+            <span class="app__dev">Nayer Dev · Estudio</span>
+            <span class="app__desc">Cuaderno digital para tablets con un tutor de IA que te explica tus apuntes.</span>
+            <span class="app__tags">
+              <span class="app__tag"><svg class="i" aria-hidden="true"><use href="#i-android"/></svg>Android</span>
+              <span class="app__tag">Gratis</span>
+              <span class="app__tag app__tag--soon">Muy pronto</span>
+            </span>
+          </span>
+          <span class="app__go">VER APP <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+        </a>
+      </li>
+
+      <li class="app app--next" data-cat="todas">
+        <div class="app__link">
+          <span class="app__icon app__icon--empty" aria-hidden="true">?</span>
+          <span class="app__body">
+            <span class="app__name">Próxima app</span>
+            <span class="app__dev">En desarrollo</span>
+            <span class="app__desc">Estoy trabajando en la siguiente. Síguela en el Discord de la comunidad.</span>
+          </span>
+          <a class="app__go app__go--ghost" href="https://discord.gg/3p7HU2fUN" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-discord"/></svg> DISCORD</a>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <button class="fx-toggle" type="button" data-fx-toggle aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg><span data-fx-label>EFECTOS: ON</span></button>
+  <nav class="footer-nav" aria-label="Pie de página">
+    <a href="../index.html">Inicio</a>
+    <a href="../landing.html">Comunidad</a>
+    <a href="../studio/index.html">Nayer Studio</a>
+  </nav>
+  <p>PRESS START © 2026 · Nayer Dev · hecho con <svg class="i" aria-hidden="true"><use href="#i-invader"/></svg> pixel power</p>
+</footer>
+
+<script>
+// Category chips: show only the apps of the chosen category ("todas" cards always stay).
+document.querySelectorAll('.apps-chip').forEach(function (chip) {
+  chip.addEventListener('click', function () {
+    var f = chip.dataset.filter;
+    document.querySelectorAll('.apps-chip').forEach(function (c) {
+      var on = c === chip; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', on);
+    });
+    document.querySelectorAll('.app').forEach(function (app) {
+      var cat = app.dataset.cat;
+      app.hidden = !(f === 'todas' || cat === f || cat === 'todas');
+    });
+  });
+});
+</script>
+<script src="../js/background.js"></script>
+<script src="../js/effects.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/ui.js"></script>
+</body>
+</html>

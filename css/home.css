@@ -252,7 +252,7 @@
 /* ===== Light mode extras ===== */
 .fx-off .skyline .w-blink, .fx-off .skyline .antenna, .fx-off .spotlight{ animation:none; }
 
-/* ===== Gate: two doors (same component for both experiences) ===== */
+/* ===== Gate: three doors (same component for both experiences) ===== */
 .tagline{ margin-bottom:22px; }
 .gate__prompt{
   margin:0 0 22px;
@@ -265,9 +265,9 @@
 }
 .doors{
   display:grid;
-  grid-template-columns:repeat(2, minmax(0, 1fr));
+  grid-template-columns:repeat(3, minmax(0, 1fr));
   gap:clamp(16px, 2vw, 28px);
-  max-width:760px;
+  max-width:1080px;
   margin:0 auto;
 }
 .door{
@@ -316,6 +316,10 @@
 }
 @media (max-width:1100px){
   .float-layer{ display:none; }
+}
+@media (max-width:900px) and (min-width:641px){
+  .doors{ grid-template-columns:repeat(2, minmax(0, 1fr)); max-width:760px; }
+  .door:last-child{ grid-column:1 / -1; justify-self:center; width:calc(50% - 14px); }
 }
 @media (max-width:640px){
   .doors{ grid-template-columns:1fr; max-width:360px; }
