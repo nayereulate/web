@@ -43,3 +43,7 @@
 .db-tester:hover{ color:var(--yellow); }
 .db-step-btn{ margin-top:14px; }
 .db-grid--steps{ grid-template-columns:repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }
+.db-tester-btn{ margin-top:18px; }
+.db-tester{ font-size:18px; color:var(--muted); }
+.hero .db-soon{ display:block; }
+.db-tester{ display:block; margin-top:10px; }
