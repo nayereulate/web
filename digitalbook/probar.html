@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js" data-root="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prueba DigitalBook antes que nadie — 3 meses de Pro gratis | Nayer Dev</title>
+<meta name="description" content="Busco testers para DigitalBook, un cuaderno digital con IA para Android. Pruébalo 14 días antes de que salga y recibe 3 meses de DigitalBook Pro gratis.">
+<meta name="theme-color" content="#09011a">
+<link rel="canonical" href="https://nayer.dev/digitalbook/probar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nayer | Eulate">
+<meta property="og:title" content="Prueba DigitalBook y gana 3 meses de Pro gratis">
+<meta property="og:description" content="Busco testers para mi cuaderno digital con IA. Solo necesitas Android y dejar la app instalada 14 días.">
+<meta property="og:url" content="https://nayer.dev/digitalbook/probar.html">
+<meta property="og:image" content="https://nayer.dev/digitalbook/icono.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/ui.css">
+<link rel="stylesheet" href="../css/about.css">
+<link rel="stylesheet" href="digitalbook.css">
+</head>
+<body>
+<script src="../js/icons.js"></script>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<div id="bg"></div>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="grid-floor" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="../index.html">NAYER<span>|</span>EULATE</a>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="topnav">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="topnav" id="topnav" aria-label="Prueba de DigitalBook">
+    <a href="#premio">Premio</a>
+    <a href="#requisitos">Requisitos</a>
+    <a href="#pasos">Pasos</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+  <button class="cmdk-btn" type="button" data-cmdk aria-label="Abrir buscador del sitio"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="cmdk-btn__label">Buscar</span><kbd data-mod-key>Ctrl</kbd><kbd>K</kbd></button>
+  <a class="back-btn" href="./" title="Volver a DigitalBook">◀ DIGITALBOOK</a>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <img class="db-icon reveal" src="icono.png" alt="Ícono de DigitalBook" width="132" height="132">
+    <div class="badges">
+      <span class="badge badge-cyan">TESTERS</span>
+      <span class="badge badge-pink">14 DIAS</span>
+      <span class="badge badge-yellow">PRO GRATIS</span>
+    </div>
+    <h1 class="glitch" data-text="PRUEBA DIGITALBOOK">PRUEBA DIGITALBOOK</h1>
+    <p class="hero-sub">Busco personas que prueben mi cuaderno digital con IA antes de que salga en Google Play. Si lo dejas instalado 14 días, te regalo <strong>3 meses de DigitalBook Pro</strong>.</p>
+    <div class="hero-cta">
+      <a href="#pasos" class="btn btn-solid"><svg class="i" aria-hidden="true"><use href="#i-gamepad"/></svg> QUIERO PROBAR</a>
+      <a href="./" class="btn btn-outline"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg> VER LA APP</a>
+    </div>
+  </section>
+
+  <section id="premio" class="section">
+    <h2 class="section-title"><span class="tag">01</span> EL PREMIO</h2>
+    <p class="section-lead">Google pide que una app nueva la prueben al menos 12 personas durante 14 días antes de publicarla. Tu ayuda hace que DigitalBook pueda salir.</p>
+    <div class="db-grid">
+      <article class="db-card db-card--plan reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-star"/></svg></span>
+        <h3>DigitalBook Pro</h3>
+        <strong>3 meses gratis</strong>
+        <p>500 créditos de IA cada mes para el tutor, resúmenes, tarjetas, foto a apuntes y todo lo demás.</p>
+      </article>
+      <article class="db-card db-card--ai reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-shield"/></svg></span>
+        <h3>Sin tarjeta</h3>
+        <p>No te pido tarjeta ni ningún pago. El regalo se activa solo en tu cuenta y al terminar no se cobra nada.</p>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-sparkles"/></svg></span>
+        <h3>Antes que nadie</h3>
+        <p>Usas la app antes de que salga y tus ideas y reportes de errores ayudan a decidir qué mejorar.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="requisitos" class="section">
+    <h2 class="section-title"><span class="tag">02</span> REQUISITOS</h2>
+    <div class="db-legal">
+      <ul>
+        <li>Un <strong>celular o tablet Android 8 o superior</strong>. Funciona en los dos, pero brilla en tablet con lápiz.</li>
+        <li>Unirte con la <strong>misma cuenta de Google que usas en tu Play Store</strong>. Si usas otra, la app no te va a aparecer.</li>
+        <li>Dejar la app <strong>instalada 14 días seguidos</strong>. Si la desinstalas antes, no cuentas para la prueba.</li>
+        <li><strong>Abrirla y usarla de vez en cuando</strong>: escribe algo, prueba una plantilla o pregúntale al tutor.</li>
+        <li><strong>Iniciar sesión con Google dentro de la app</strong> (en "Tu cuenta"). Así sé a qué cuenta mandarle el regalo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pasos" class="section">
+    <h2 class="section-title"><span class="tag">03</span> PASOS</h2>
+    <div class="db-grid db-grid--steps">
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-users"/></svg></span>
+        <h3>1. Entra al grupo</h3>
+        <p>Entra al grupo de testers con tu cuenta de Google y presiona "Unirse al grupo".</p>
+        <a class="btn btn-solid db-step-btn" href="https://groups.google.com/g/digitalbook-testers" target="_blank" rel="noopener">UNIRME</a>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-check"/></svg></span>
+        <h3>2. Acepta la prueba</h3>
+        <p>Abre este enlace y presiona "Convertirse en tester". Si te dice que no tienes acceso, espera unos minutos después de unirte al grupo.</p>
+        <a class="btn btn-solid db-step-btn" href="https://play.google.com/apps/testing/com.digitalbook.notes" target="_blank" rel="noopener">ACEPTAR</a>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-download"/></svg></span>
+        <h3>3. Instala la app</h3>
+        <p>Descárgala desde Google Play. Puede tardar un rato en aparecer después de aceptar.</p>
+        <a class="btn btn-solid db-step-btn" href="https://play.google.com/store/apps/details?id=com.digitalbook.notes" target="_blank" rel="noopener">INSTALAR</a>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-user"/></svg></span>
+        <h3>4. Inicia sesión</h3>
+        <p>En la app, abre "Tu cuenta" e inicia sesión con Google. Ya está: déjala instalada 14 días y úsala cuando quieras.</p>
+      </article>
+    </div>
+    <p class="db-note">Hazlo desde el celular o tablet donde vas a instalar la app, con la misma cuenta de Google en los pasos 1 y 2.</p>
+  </section>
+
+  <section id="preguntas" class="section db-faq">
+    <h2 class="section-title"><span class="tag">04</span> PREGUNTAS</h2>
+    <details>
+      <summary>¿Me van a cobrar algo?</summary>
+      <p>No. La prueba es gratis y el regalo de Pro no pide tarjeta. Al terminar los 3 meses vuelves al plan gratis sin que se cobre nada.</p>
+    </details>
+    <details>
+      <summary>¿Cuándo recibo los 3 meses de Pro?</summary>
+      <p>Cuando termine la prueba de 14 días. Lo activo en la cuenta de Google con la que iniciaste sesión en la app y lo verás en "Tu cuenta".</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa si la desinstalo antes?</summary>
+      <p>Para Google ya no cuentas como tester y no podré darte el regalo. Si la desinstalaste sin querer, vuelve a instalarla lo antes posible.</p>
+    </details>
+    <details>
+      <summary>¿Tengo que dejar una reseña?</summary>
+      <p>No. El regalo es por probar la app, no por calificarla. Si encuentras un error o tienes una idea, cuéntamelo por Discord o por correo.</p>
+    </details>
+    <details>
+      <summary>¿Qué datos ven de mí?</summary>
+      <p>Al unirte al grupo se ve tu correo de Google, que uso solo para darte acceso a la prueba y activar el regalo. Lo explico todo en la <a href="privacidad.html">política de privacidad</a>.</p>
+    </details>
+    <details>
+      <summary>No me aparece la app en Play Store</summary>
+      <p>Revisa que tu Play Store use la misma cuenta con la que te uniste al grupo (toca tu foto arriba a la derecha para cambiarla). Luego vuelve a abrir el enlace del paso 2.</p>
+    </details>
+  </section>
+
+  <section class="section section-contact">
+    <h2 class="section-title"><span class="tag">05</span> ¿DUDAS O ERRORES?</h2>
+    <p class="section-lead">Escríbeme o pasa por el Discord de la comunidad.</p>
+    <a class="btn btn-solid btn-big" href="mailto:nayereulate0.0@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg> ESCRIBIR UN CORREO</a>
+    <a class="btn btn-outline" href="https://discord.gg/3p7HU2fUN" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-discord"/></svg> DISCORD</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <button class="fx-toggle" type="button" data-fx-toggle aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg><span data-fx-label>EFECTOS: ON</span></button>
+  <nav class="footer-nav" aria-label="Pie de página">
+    <a href="../index.html">Inicio</a>
+    <a href="../apps/">Apps</a>
+    <a href="./">DigitalBook</a>
+    <a href="privacidad.html">Política de privacidad</a>
+  </nav>
+  <p>PRESS START © 2026 · Nayer Dev · hecho con <svg class="i" aria-hidden="true"><use href="#i-invader"/></svg> pixel power</p>
+</footer>
+
+<button class="back-to-top" id="backTop" type="button" title="Volver arriba" aria-label="Volver arriba">▲</button>
+
+<script src="../js/background.js"></script>
+<script src="../js/effects.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/ui.js"></script>
+</body>
+</html>

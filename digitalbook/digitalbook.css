@@ -37,3 +37,9 @@
 .db-legal strong{ color:var(--text); }
 .db-legal .db-updated{ color:var(--muted); font-size:17px; }
 .db-legal code{ font-size:.85em; }
+
+/* Página de testers */
+.db-tester{ display:block; margin-top:14px; font-size:20px; color:var(--cyan); }
+.db-tester:hover{ color:var(--yellow); }
+.db-step-btn{ margin-top:14px; }
+.db-grid--steps{ grid-template-columns:repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }
