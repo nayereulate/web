@@ -105,6 +105,7 @@
     { g: 'Comunidad', label: 'DigitalBook: cuaderno con IA', icon: 'book', href: 'digitalbook/', k: 'app android tablet notas apuntes ia tutor' },
     { g: 'Comunidad', label: 'DigitalBook: ser tester (3 meses de Pro gratis)', icon: 'gamepad', href: 'digitalbook/probar.html', k: 'tester prueba beta gratis pro' },
     { g: 'Comunidad', label: 'DigitalBook: política de privacidad', icon: 'shield', href: 'digitalbook/privacidad.html', k: 'privacidad datos borrar cuenta' },
+    { g: 'Comunidad', label: 'DigitalBook: términos y condiciones', icon: 'book', href: 'digitalbook/terminos.html', k: 'terminos condiciones creditos suscripcion pro reembolso' },
     { g: 'Comunidad', label: 'Apoyar el proyecto', icon: 'heart', href: 'landing.html#apoyar', k: 'donar donacion qr' },
     { g: 'Nayer Studio', label: 'Ir a Nayer Studio (clientes)', icon: 'briefcase', href: 'studio/index.html', k: 'servicios contratar agencia cotizar' }
   ].concat(SOCIAL, [
