@@ -1,0 +1,39 @@
+/* DigitalBook: landing y política de privacidad. Se apoya en base/layout/ui/about.css. */
+
+.db-icon{
+  width:clamp(96px, 9vw, 132px); height:auto; margin:0 auto 18px; display:block;
+  image-rendering:auto; border:3px solid var(--cyan);
+  box-shadow:6px 6px 0 0 var(--pink), 0 0 28px rgba(0,240,255,.25);
+}
+.db-soon{ display:inline-block; margin-top:14px; font-family:'Press Start 2P', monospace; font-size:10px;
+  color:var(--yellow); letter-spacing:.06em; }
+
+.db-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap:18px; }
+.db-card{ --accent:var(--cyan); background:var(--bg-mid); border:2px solid var(--accent); padding:20px;
+  box-shadow:4px 4px 0 0 var(--accent); }
+.db-card h3{ font-family:'Press Start 2P', monospace; font-size:11px; line-height:1.6; color:var(--accent); margin:12px 0 8px; }
+.db-card p{ font-size:18px; color:#c7c7e6; margin:0; line-height:1.45; }
+.db-card .icon-tile{ color:var(--accent); }
+.db-card--ai{ --accent:var(--pink); }
+.db-card--plan{ --accent:var(--yellow); }
+.db-card--plan strong{ display:block; font-family:'Press Start 2P', monospace; font-size:16px; color:var(--text); margin:6px 0 10px; }
+
+.db-note{ font-size:18px; color:var(--muted); margin-top:20px; max-width:70ch; }
+
+.db-faq details{ background:var(--bg-mid); border:2px solid var(--purple); margin-bottom:12px; }
+.db-faq summary{ cursor:pointer; padding:16px 18px; font-size:20px; color:var(--text); list-style:none; }
+.db-faq summary::-webkit-details-marker{ display:none; }
+.db-faq summary::before{ content:'▶'; color:var(--cyan); margin-right:10px; display:inline-block; transition:transform .2s; }
+.db-faq details[open] summary::before{ transform:rotate(90deg); }
+.db-faq details p{ margin:0; padding:0 18px 18px 42px; font-size:18px; color:#c7c7e6; line-height:1.5; }
+
+/* Política de privacidad: texto largo y legible. */
+.db-legal{ max-width:760px; }
+.db-legal h2{ font-family:'Press Start 2P', monospace; font-size:13px; line-height:1.7; color:var(--cyan); margin:38px 0 12px; }
+.db-legal p, .db-legal li{ font-size:19px; line-height:1.6; color:#dfe6ff; }
+.db-legal ul{ padding-left:22px; }
+.db-legal li{ margin-bottom:8px; }
+.db-legal a{ color:var(--yellow); }
+.db-legal strong{ color:var(--text); }
+.db-legal .db-updated{ color:var(--muted); font-size:17px; }
+.db-legal code{ font-size:.85em; }

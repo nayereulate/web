@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js" data-root="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigitalBook — Cuaderno digital con IA para tu tablet | Nayer Dev</title>
+<meta name="description" content="DigitalBook es un cuaderno digital para tablets Android: escribe con tu lápiz, usa plantillas y papeles, y estudia con un asistente de IA que resume, crea tarjetas, toma exámenes y te explica paso a paso.">
+<meta name="theme-color" content="#09011a">
+<link rel="canonical" href="https://nayer.dev/digitalbook/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nayer | Eulate">
+<meta property="og:title" content="DigitalBook — Cuaderno digital con IA para tu tablet">
+<meta property="og:description" content="Escribe a mano como en papel y estudia con un tutor de IA. Lo básico es gratis y funciona sin internet.">
+<meta property="og:url" content="https://nayer.dev/digitalbook/">
+<meta property="og:image" content="https://nayer.dev/digitalbook/icono.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/ui.css">
+<link rel="stylesheet" href="../css/about.css">
+<link rel="stylesheet" href="digitalbook.css">
+</head>
+<body>
+<script src="../js/icons.js"></script>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<div id="bg"></div>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="grid-floor" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="../index.html">NAYER<span>|</span>EULATE</a>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="topnav">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="topnav" id="topnav" aria-label="DigitalBook">
+    <a href="#funciones">Funciones</a>
+    <a href="#ia">Asistente IA</a>
+    <a href="#creditos">Planes</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="privacidad.html">Privacidad</a>
+  </nav>
+  <button class="cmdk-btn" type="button" data-cmdk aria-label="Abrir buscador del sitio"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="cmdk-btn__label">Buscar</span><kbd data-mod-key>Ctrl</kbd><kbd>K</kbd></button>
+  <a class="back-btn" href="../landing.html" title="Volver a la comunidad">◀ COMUNIDAD</a>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <img class="db-icon reveal" src="icono.png" alt="Ícono de DigitalBook: una hoja con líneas y un lápiz azul" width="132" height="132">
+    <div class="badges">
+      <span class="badge badge-cyan">ANDROID</span>
+      <span class="badge badge-pink">CON IA</span>
+      <span class="badge badge-yellow">TABLETS</span>
+    </div>
+    <h1 class="glitch" data-text="DIGITALBOOK">DIGITALBOOK</h1>
+    <p class="hero-sub">Tu cuaderno de papel, pero en la tablet. Escribe con tu lápiz, organiza tus apuntes y estudia con un tutor de IA que te explica paso a paso.</p>
+    <div class="hero-cta">
+      <a href="#funciones" class="btn btn-solid"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg> VER FUNCIONES</a>
+      <a href="#ia" class="btn btn-outline"><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg> ASISTENTE IA</a>
+    </div>
+    <span class="db-soon">▶ MUY PRONTO EN GOOGLE PLAY</span>
+  </section>
+
+  <section id="funciones" class="section">
+    <h2 class="section-title"><span class="tag">01</span> GRATIS Y SIN INTERNET</h2>
+    <p class="section-lead">Todo lo básico funciona sin cuenta y sin conexión. Tus cuadernos se guardan en tu tablet.</p>
+    <div class="db-grid">
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-palette"/></svg></span>
+        <h3>Escribe como en papel</h3>
+        <p>Lápiz, colores, grosores, borrador y selección. Pasa de hoja deslizando, con una animación de doblez real.</p>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-layers"/></svg></span>
+        <h3>Papeles y plantillas</h3>
+        <p>Rayas, cuadros, puntos, liso o tu propio papel, y plantillas listas para tareas, horarios y más.</p>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-mic"/></svg></span>
+        <h3>Audio y fotos</h3>
+        <p>Graba la clase mientras escribes, pega fotos y stickers, y exporta tus páginas a PDF.</p>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-globe"/></svg></span>
+        <h3>Herramientas sin conexión</h3>
+        <p>Reconoce tu letra, traduce, lee en voz alta, grafica funciones y repasa tarjetas de estudio.</p>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-save"/></svg></span>
+        <h3>Copias de seguridad</h3>
+        <p>Guarda todo en un archivo o activa una copia automática diaria en la carpeta que elijas.</p>
+      </article>
+      <article class="db-card reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-folder"/></svg></span>
+        <h3>Biblioteca ordenada</h3>
+        <p>Organiza tus cuadernos en carpetas y busca para encontrar cualquier apunte rápido.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="ia" class="section">
+    <h2 class="section-title"><span class="tag">02</span> ASISTENTE CON IA</h2>
+    <p class="section-lead">Un asistente que entiende tus apuntes, incluso escritos a mano. Usa créditos y necesita internet.</p>
+    <div class="db-grid">
+      <article class="db-card db-card--ai reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-cap"/></svg></span>
+        <h3>Tutor</h3>
+        <p>Pregúntale lo que no entiendas de la página. Te explica paso a paso y con calma.</p>
+      </article>
+      <article class="db-card db-card--ai reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-zap"/></svg></span>
+        <h3>Resumir y esquematizar</h3>
+        <p>Convierte una página llena de apuntes en un resumen claro o un esquema.</p>
+      </article>
+      <article class="db-card db-card--ai reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-star"/></svg></span>
+        <h3>Tarjetas y mini examen</h3>
+        <p>Crea tarjetas de estudio y preguntas de práctica a partir de lo que escribiste.</p>
+      </article>
+      <article class="db-card db-card--ai reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-eye"/></svg></span>
+        <h3>Foto a apuntes</h3>
+        <p>Toma una foto de la pizarra o de un libro y la convierte en apuntes ordenados.</p>
+      </article>
+      <article class="db-card db-card--ai reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-calendar"/></svg></span>
+        <h3>Plan de estudio</h3>
+        <p>Dile de qué es tu examen y arma un plan con lo que tienes en tus cuadernos.</p>
+      </article>
+      <article class="db-card db-card--ai reveal">
+        <span class="icon-tile" aria-hidden="true"><svg class="i"><use href="#i-check"/></svg></span>
+        <h3>Resolver y revisar</h3>
+        <p>Resuelve ejercicios paso a paso, revisa tu tarea, corrige la ortografía y dibuja diagramas.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="creditos" class="section">
+    <h2 class="section-title"><span class="tag">03</span> PLANES</h2>
+    <p class="section-lead">Cada función con IA cuesta créditos: la mayoría 1, dibujar 2 y las avanzadas (como resolver paso a paso) 25. Lo que no usa IA es gratis.</p>
+    <div class="db-grid">
+      <article class="db-card db-card--plan reveal">
+        <h3>Gratis</h3>
+        <strong>30 créditos</strong>
+        <p>Al iniciar sesión con Google. Cada mes se recargan hasta 10.</p>
+      </article>
+      <article class="db-card db-card--plan reveal">
+        <h3>Paquetes</h3>
+        <strong>200 · 600</strong>
+        <p>Pago único dentro de la app. Los créditos no vencen.</p>
+      </article>
+      <article class="db-card db-card--plan reveal">
+        <h3>DigitalBook Pro</h3>
+        <strong>500 / mes</strong>
+        <p>Suscripción mensual. Cancela cuando quieras desde Google Play.</p>
+      </article>
+    </div>
+    <p class="db-note">Los precios se muestran en tu moneda dentro de la app y los cobra Google Play.</p>
+  </section>
+
+  <section id="preguntas" class="section db-faq">
+    <h2 class="section-title"><span class="tag">04</span> PREGUNTAS</h2>
+    <details class="reveal">
+      <summary>¿Necesito una cuenta?</summary>
+      <p>No para escribir, usar plantillas, exportar PDF ni las herramientas sin conexión. Solo para el asistente con IA, que usa tu cuenta de Google para guardar tus créditos.</p>
+    </details>
+    <details class="reveal">
+      <summary>¿Mis cuadernos se suben a internet?</summary>
+      <p>No. Se guardan en tu tablet. Solo cuando usas una función con IA se envía lo necesario (por ejemplo, la página actual) para generar la respuesta, y no se guarda en nuestro servidor. Lee la <a href="privacidad.html">política de privacidad</a>.</p>
+    </details>
+    <details class="reveal">
+      <summary>¿Qué pasa si se me acaban los créditos?</summary>
+      <p>Todo lo que no usa IA sigue funcionando igual. Puedes esperar la recarga mensual gratis o comprar un paquete.</p>
+    </details>
+    <details class="reveal">
+      <summary>¿En qué dispositivos funciona?</summary>
+      <p>En tablets y celulares Android 8 o superior. Está pensada para tablets con lápiz, pero también funciona con el dedo.</p>
+    </details>
+    <details class="reveal">
+      <summary>¿Cómo borro mi cuenta?</summary>
+      <p>Dentro de la app, en Tu cuenta → Borrar mi cuenta. También puedes escribirnos a <a href="mailto:nayereulate0.0@gmail.com">nayereulate0.0@gmail.com</a>.</p>
+    </details>
+  </section>
+
+  <section class="section section-contact">
+    <h2 class="section-title"><span class="tag">05</span> ¿DUDAS O IDEAS?</h2>
+    <p class="section-lead">Escríbeme o pasa por el Discord de la comunidad.</p>
+    <a class="btn btn-solid btn-big" href="mailto:nayereulate0.0@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg> ESCRIBIR UN CORREO</a>
+    <a class="btn btn-outline" href="https://discord.gg/3p7HU2fUN" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-discord"/></svg> DISCORD</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <button class="fx-toggle" type="button" data-fx-toggle aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg><span data-fx-label>EFECTOS: ON</span></button>
+  <nav class="footer-nav" aria-label="Pie de página">
+    <a href="../index.html">Inicio</a>
+    <a href="../landing.html">Comunidad</a>
+    <a href="#funciones">Funciones</a>
+    <a href="privacidad.html">Política de privacidad</a>
+  </nav>
+  <p>PRESS START © 2026 · Nayer Dev · hecho con <svg class="i" aria-hidden="true"><use href="#i-invader"/></svg> pixel power</p>
+</footer>
+
+<button class="back-to-top" id="backTop" type="button" title="Volver arriba" aria-label="Volver arriba">▲</button>
+
+<script src="../js/background.js"></script>
+<script src="../js/effects.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js" data-root="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — DigitalBook | Nayer Dev</title>
+<meta name="description" content="Qué datos usa DigitalBook, para qué, con quién se comparten y cómo borrarlos.">
+<meta name="theme-color" content="#09011a">
+<link rel="canonical" href="https://nayer.dev/digitalbook/privacidad.html">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/ui.css">
+<link rel="stylesheet" href="../css/about.css">
+<link rel="stylesheet" href="digitalbook.css">
+</head>
+<body>
+<script src="../js/icons.js"></script>
+
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<div id="bg"></div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="../index.html">NAYER<span>|</span>EULATE</a>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="topnav">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="topnav" id="topnav" aria-label="DigitalBook">
+    <a href="index.html">DigitalBook</a>
+    <a href="#datos">Datos</a>
+    <a href="#ia">IA</a>
+    <a href="#borrar">Borrar cuenta</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button class="cmdk-btn" type="button" data-cmdk aria-label="Abrir buscador del sitio"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="cmdk-btn__label">Buscar</span><kbd data-mod-key>Ctrl</kbd><kbd>K</kbd></button>
+  <a class="back-btn" href="index.html" title="Volver a DigitalBook">◀ DIGITALBOOK</a>
+</header>
+
+<main id="main">
+  <section class="section db-legal">
+    <h1 class="section-title"><span class="tag">DB</span> PRIVACIDAD</h1>
+    <p class="db-updated">Última actualización: 23 de diciembre de 2026</p>
+
+    <p>Esta política explica qué datos usa la app <strong>DigitalBook</strong> (paquete <code>com.digitalbook.notes</code>), para qué los usa, con quién se comparten y cómo puedes borrarlos. El responsable de la app es <strong>Nayer Dev</strong>. Puedes escribirnos a <a href="mailto:nayereulate0.0@gmail.com">nayereulate0.0@gmail.com</a>.</p>
+
+    <h2 id="resumen">En resumen</h2>
+    <ul>
+      <li>Tus cuadernos, fotos, audios y stickers <strong>se guardan solo en tu dispositivo</strong>. No los subimos a ningún servidor.</li>
+      <li>Si inicias sesión para usar la IA, guardamos tu <strong>cuenta de Google</strong> (identificador y correo), tus <strong>créditos</strong> y tus <strong>compras</strong>.</li>
+      <li>Cuando usas una función con IA, enviamos lo necesario para responderte a <strong>Anthropic</strong> (Claude). <strong>No guardamos</strong> ese contenido.</li>
+      <li>No mostramos publicidad, no vendemos tus datos y no usamos herramientas de analítica ni rastreo.</li>
+      <li>Puedes <strong>borrar tu cuenta</strong> desde la app en cualquier momento.</li>
+    </ul>
+
+    <h2 id="sin-cuenta">Sin cuenta: todo queda en tu dispositivo</h2>
+    <p>Para escribir, usar plantillas, grabar audio, pegar fotos, exportar PDF y usar las herramientas sin conexión no necesitas cuenta. Todo eso se guarda en el almacenamiento privado de la app en tu dispositivo. Las copias de seguridad se guardan solo donde tú elijas (por ejemplo, tu carpeta de Descargas o Google Drive).</p>
+    <p>Algunas funciones usan servicios de tu propio dispositivo:</p>
+    <ul>
+      <li><strong>Micrófono:</strong> para grabar audio en tus páginas y para el dictado por voz. Los audios se guardan en tu dispositivo. El dictado lo hace el reconocimiento de voz del sistema (normalmente de Google), según la configuración de tu dispositivo.</li>
+      <li><strong>Cámara y galería:</strong> solo cuando tú tomas o eliges una foto. La app no accede a tus fotos por su cuenta.</li>
+      <li><strong>Reconocer letra, traducir y leer en voz alta:</strong> funcionan en el dispositivo. La primera vez, la app descarga de Google los modelos necesarios.</li>
+    </ul>
+
+    <h2 id="datos">Con cuenta: qué datos guardamos</h2>
+    <p>El asistente con IA necesita una cuenta para guardar tus créditos. Al iniciar sesión con Google guardamos en nuestro servidor:</p>
+    <ul>
+      <li><strong>Datos de la cuenta:</strong> el identificador de tu cuenta de Google y tu correo electrónico, la fecha en que creaste la cuenta, tu saldo de créditos y tu plan (gratis o Pro).</li>
+      <li><strong>Historial de uso:</strong> qué función con IA usaste, cuántos créditos costó, su tamaño (en tokens) y la fecha. <strong>No guardamos el contenido</strong> de tus páginas, preguntas ni respuestas.</li>
+      <li><strong>Compras:</strong> el producto, el identificador de compra que entrega Google Play, los créditos otorgados, el estado y la fecha. Nunca recibimos los datos de tu tarjeta ni de tu forma de pago.</li>
+      <li><strong>Códigos de regalo:</strong> qué código canjeaste y cuándo, junto a una huella anónima de tu cuenta para que cada código se use una sola vez. Los intentos fallidos se guardan como máximo un día, para evitar que alguien pruebe códigos al azar.</li>
+    </ul>
+    <p>Usamos estos datos solo para que funcionen tu cuenta, tus créditos y tus compras, para evitar abusos y para conocer el costo del servicio.</p>
+
+    <h2 id="ia">Funciones con IA</h2>
+    <p>Cuando usas una función con IA (por ejemplo, Tutor, Resumir o Foto a apuntes), la app envía a nuestro servidor el contenido necesario para esa función: una imagen de la página actual, el texto que escribiste, tu pregunta o la foto que elegiste. Nuestro servidor lo reenvía a <strong>Anthropic</strong>, la empresa que creó la IA Claude, para generar la respuesta, y te la devuelve.</p>
+    <p>Nuestro servidor <strong>no guarda</strong> ese contenido. Anthropic lo procesa como proveedor bajo sus condiciones comerciales: no lo usa para entrenar sus modelos y lo conserva solo por un tiempo limitado. Más información en la <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">política de privacidad de Anthropic</a>.</p>
+    <p>Te recomendamos no incluir datos muy sensibles (contraseñas, datos médicos o bancarios) en las páginas que envías a la IA.</p>
+
+    <h2 id="terceros">Con quién se comparten</h2>
+    <p>No vendemos ni alquilamos tus datos. Solo trabajan con ellos estos proveedores, para prestar el servicio:</p>
+    <ul>
+      <li><strong>Google:</strong> inicio de sesión con Google, pagos y suscripciones de Google Play (con quien verificamos tus compras) y los modelos de reconocimiento de letra y traducción.</li>
+      <li><strong>Anthropic:</strong> procesa el contenido de las funciones con IA, como se explica arriba.</li>
+      <li><strong>Cloudflare:</strong> aloja nuestro servidor y su base de datos.</li>
+    </ul>
+    <p>También podríamos compartir datos si una ley o una autoridad competente nos lo exige.</p>
+
+    <h2 id="seguridad">Seguridad y conservación</h2>
+    <p>Todas las comunicaciones con nuestro servidor van cifradas (HTTPS). Las claves de acceso a los servicios se guardan solo en el servidor, nunca dentro de la app. Conservamos los datos de tu cuenta mientras la tengas activa.</p>
+
+    <h2 id="borrar">Cómo borrar tu cuenta y tus datos</h2>
+    <p>En la app, abre <strong>Tu cuenta → Borrar mi cuenta</strong>. Al confirmarlo, borramos de inmediato tu cuenta (identificador, correo, créditos y plan), tu historial de uso y tus intentos de canje. Solo conservamos, sin datos personales:</p>
+    <ul>
+      <li>los registros de compra, anónimos, porque una misma compra no se puede volver a acreditar;</li>
+      <li>una huella anónima de tu cuenta, para que los créditos de bienvenida y los códigos de regalo no se reclamen dos veces.</li>
+    </ul>
+    <p>Si ya no tienes la app, escríbenos a <a href="mailto:nayereulate0.0@gmail.com">nayereulate0.0@gmail.com</a> desde el correo de tu cuenta y la borraremos. Tus cuadernos están en tu dispositivo: se borran al desinstalar la app o al borrar sus datos.</p>
+    <p>Cancelar una suscripción se hace desde Google Play → Pagos y suscripciones. Borrar tu cuenta no cancela la suscripción por sí solo.</p>
+
+    <h2 id="menores">Menores de edad</h2>
+    <p>DigitalBook es una app de estudio que pueden usar estudiantes. Las funciones con IA y las compras requieren una cuenta de Google, que sigue las reglas de edad de Google. Si eres madre, padre o tutor y crees que tu hijo nos dio datos sin tu permiso, escríbenos y los borraremos.</p>
+
+    <h2 id="cambios">Cambios a esta política</h2>
+    <p>Si cambiamos esta política, actualizaremos la fecha de arriba y, si el cambio es importante, lo avisaremos dentro de la app.</p>
+
+    <h2 id="contacto">Contacto</h2>
+    <p>Nayer Dev · <a href="mailto:nayereulate0.0@gmail.com">nayereulate0.0@gmail.com</a> · <a href="https://nayer.dev/digitalbook/">nayer.dev/digitalbook</a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <nav class="footer-nav" aria-label="Pie de página">
+    <a href="../index.html">Inicio</a>
+    <a href="index.html">DigitalBook</a>
+    <a href="#main">Arriba</a>
+  </nav>
+  <p>PRESS START © 2026 · Nayer Dev</p>
+</footer>
+
+<button class="back-to-top" id="backTop" type="button" title="Volver arriba" aria-label="Volver arriba">▲</button>
+
+<script src="../js/site.js"></script>
+<script src="../js/ui.js"></script>
+</body>
+</html>
