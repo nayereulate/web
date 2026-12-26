@@ -333,6 +333,6 @@
   .hero-avatar{ width:72px; height:72px; }
 }
 
-/* Tester call to action under the doors */
-.gate__tester{ margin-top:clamp(26px, 3vw, 38px); }
-.gate__tester-note{ margin:12px 0 0; font-size:18px; color:var(--muted); }
+/* Tester call to action, first thing on the page */
+.gate__tester{ margin-top:0; }
+.gate__tester-note{ margin:10px 0 clamp(52px, 7vw, 96px); position:relative; z-index:1; font-size:18px; color:var(--muted); }
